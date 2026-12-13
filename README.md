@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Xnn82 my current published Mods can be found here: www.nexusmods.com/sekiro/users/6357153?tab=user+files
+- 👋 Hi, I’m Xnn my current published Mods can be found here: www.nexusmods.com/sekiro/users/6357153?tab=user+files
 - 👀 I’m interested in ... Sekiro Modding, and just about everything that comes with it :)
 - 🌱 I’m currently learning ... anything my brain is able to comprehend and grabs my interest..
 - 💞️ I’m looking to collaborate on ... Modding in general and anything affiliated with that :D
